@@ -87,7 +87,7 @@ function Landing({ onEnter }) {
           <p className="hero-body">
             Connect any GitHub repo. Ask questions in plain English.
             Get instant code reviews, bug reports, and unit tests —
-            powered by Llama 3.3 70B and semantic search over your entire codebase.
+            powered by GPT-OSS 120B and semantic search over your entire codebase.
           </p>
 
           <div className="hero-actions">
@@ -116,7 +116,7 @@ function Landing({ onEnter }) {
             </div>
             <div className="stat-divider"></div>
             <div className="stat">
-              <span className="stat-num">70B</span>
+              <span className="stat-num">120B</span>
               <span className="stat-label">Parameter Model</span>
             </div>
           </div>
@@ -157,7 +157,7 @@ function Landing({ onEnter }) {
       <div className="stack-section">
         <p className="features-label">BUILT WITH</p>
         <div className="stack-row">
-          {["FastAPI", "React + Vite", "Qdrant Cloud", "Llama 3.3 70B", "PostgreSQL", "Sentence Transformers", "GitHub OAuth 2.0"].map((t) => (
+          {["FastAPI", "React + Vite", "Qdrant Cloud", "GPT-OSS 120B", "PostgreSQL", "Sentence Transformers", "GitHub OAuth 2.0"].map((t) => (
             <span key={t} className="stack-tag">{t}</span>
           ))}
         </div>
