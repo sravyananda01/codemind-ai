@@ -54,7 +54,7 @@ User → GitHub OAuth Login
            ↓
    Qdrant Cloud (vector storage + semantic search)
            ↓
-   Groq LLM — Llama 3.3 70B (analysis + answers)
+   Groq LLM — GPT-OSS 120B (analysis + answers)
            ↓
    FastAPI Backend ←→ PostgreSQL (history)
            ↓
@@ -67,7 +67,7 @@ User → GitHub OAuth Login
 
 ### Backend
 - **FastAPI** — high-performance Python web framework
-- **Groq API** — Llama 3.3 70B for AI analysis (free, fast inference)
+- **Groq API** — GPT-OSS 120B for AI analysis (free, fast inference)
 - **Sentence Transformers** — `all-MiniLM-L6-v2` for code embeddings
 - **Qdrant Cloud** — vector database for semantic search
 - **PostgreSQL + SQLAlchemy** — storing query history
@@ -88,7 +88,7 @@ User → GitHub OAuth Login
 4. Embeddings stored in Qdrant Cloud vector database
 5. User asks a question → question converted to embedding
 6. Qdrant finds the 3 most similar code chunks (semantic search)
-7. Those chunks + the question are sent to Llama 3.3 70B
+7. Those chunks + the question are sent to GPT-OSS 120B
 8. AI gives a grounded, accurate answer based on real code
 9. Answer displayed in React dashboard + saved to PostgreSQL
 
@@ -158,7 +158,7 @@ http://localhost:5173
 
 - **Why RAG over simple prompting?** — LLMs have token limits. Sending an entire codebase directly is impossible. RAG lets us retrieve only the relevant chunks, making it scalable.
 - **Why Qdrant over ChromaDB?** — Qdrant Cloud offers a free hosted tier, meaning zero infrastructure setup. Better for a portfolio project that needs a live demo.
-- **Why Groq over OpenAI?** — Groq offers free, extremely fast inference for Llama 3.3 70B. No credit card needed, perfect for student projects.
+- **Why Groq over OpenAI?** — Groq offers free, extremely fast inference for GPT-OSS 120B. No credit card needed, perfect for student projects.
 - **Why sentence-transformers `all-MiniLM-L6-v2`?** — Lightweight (80MB), runs locally with no API cost, produces 384-dimensional embeddings good enough for code similarity.
 
 ---
