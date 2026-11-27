@@ -1,5 +1,5 @@
 import { useState } from "react";
-import ReactMarkdown from "react";
+import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import Landing from "./Landing";
 import History from "./History";
@@ -90,7 +90,9 @@ function App() {
           {answer && (
             <div className="answer-box">
               <h3>Answer:</h3>
-              <ReactMarkdown remarkPlugins={[remarkGfm]}>{answer}</ReactMarkdown>
+              <div className="markdown-body">
+                <ReactMarkdown remarkPlugins={[remarkGfm]}>{answer}</ReactMarkdown>
+              </div>
             </div>
           )}
         </>
