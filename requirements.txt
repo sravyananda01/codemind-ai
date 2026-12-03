@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+httpx
+groq
+fastembed
+qdrant-client
+sqlalchemy
+psycopg2-binary
