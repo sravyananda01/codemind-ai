@@ -1,3 +1,4 @@
+import { API_URL } from "./config";
 import { useState, useEffect } from "react";
 import ReactMarkdown from "react-markdown";
 
@@ -6,7 +7,7 @@ function History() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("http://127.0.0.1:8000/history")
+    fetch(`${API_URL}/history`)
       .then((res) => res.json())
       .then((data) => {
         setHistory(data.history);

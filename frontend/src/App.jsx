@@ -1,3 +1,4 @@
+import { API_URL } from "./config";
 import { useState } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -19,7 +20,7 @@ function App() {
     setAnswer("");
     try {
       const response = await fetch(
-        `http://127.0.0.1:8000/ask-repo?query=${encodeURIComponent(query)}`
+        `${API_URL}/ask-repo?query=${encodeURIComponent(query)}`
       );
       const data = await response.json();
       setAnswer(data.answer);

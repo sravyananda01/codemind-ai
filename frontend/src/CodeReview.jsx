@@ -20,7 +20,7 @@ function CodeReview() {
     const endpoint = mode === "review" ? "analyze-code" : "generate-tests";
     try {
       const response = await fetch(
-        `http://127.0.0.1:8000/${endpoint}?owner=${owner}&repo=${repo}&path=${path}&token=${token}`
+        `${API_URL}/${endpoint}?owner=${owner}&repo=${repo}&path=${path}&token=${token}`
       );
       const data = await response.json();
       setResult(mode === "review" ? data.ai_analysis : data.generated_tests);
